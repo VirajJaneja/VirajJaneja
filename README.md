@@ -2,59 +2,83 @@
 
 # Viraj Janeja
 
-### Computer Science @ UMBC · AI/ML · Building software from data to interface
+### Computer Science @ UMBC
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/viraj-janeja-91032324b/)
-[![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VirajJaneja)
+**Computer Science undergraduate at UMBC (AI/ML) interested in systems and embedded programming, interactive software, applied AI, and data science.**
 
 </div>
 
 ---
 
-I’m a Computer Science undergraduate at the University of Maryland, Baltimore County, graduating in December 2028. I like building projects that bring together software engineering, data, and interactive systems—from browser-based tools to simulations and games.
+## About Me
 
-## Projects
+I enjoy building projects that allow me to combine my skillset, technical interests, and hobby interests.
 
-### Mythic Shop Tracker
-A browser-based tracker for League of Legends Mythic Shop rotations. It displays skin appearance history and estimates the next eligibility date from patch data.
+My interests span applied artificial intelligence and data science, as well as lower-level computing, systems, and embedded programming.
 
-**Stack:** JavaScript · D3.js · HTML · CSS · Python
 
-[View project](https://github.com/VirajJaneja/MythicShopTracker)
-
-### Runeterran Arena
-A Java game project with character selection, combat abilities, and a turn-based arena system.
-
-**Stack:** Java · Java Swing
-
-[View project](https://github.com/VirajJaneja/RuneterranArena)
+## Featured Projects
 
 ### Dune Sim
-An interactive C++ simulation inspired by the landscape of Arrakis, with terrain editing and an evolving sandworm simulation.
 
-**Stack:** C++ · SFML · CMake
+A C++/SFML terrain sandbox inspired by Arrakis. The current prototype lets users place and clear terrain on a pixel-scaled grid, with sandworm behavior in development.
 
-[View project](https://github.com/VirajJaneja/dune-sim)
+**Stack:** `C++` · `SFML` · `CMake`  
+**Project details:** 170 × 132 cell grid · 5 initialized sandworm markers  
+[View Dune Sim](https://github.com/VirajJaneja/dune-sim)
 
-## Tech Stack
+### Runeterran Arena
+
+A Java Swing turn-based battle game. Build a team of characters, manage skill points, use attacks and abilities, and switch characters during combat. Mage, Fighter, and Ranger classes use a counter cycle.
+
+**Stack:** `Java` · `Java Swing`  
+**Project details:** 6 selectable characters · Minimum team size of 3  
+[View Runeterran Arena](https://github.com/VirajJaneja/RuneterranArena)
+
+## Skills & Interests
+
+- **languages**  
+  - Python
+  - C++
+  - C
+  - Java
+  - Assembly
+  - HTML/CSS
+  - C#
+  - Haskell
+- Libraries
+  - SFML
+  - Pandas
+  - Java Swing
+  - Numpy
+  - Matplotlib
+  - skLearn
+- **Platforms**
+  - Git
+  - Jira
+  - Unity
+  - Jupyter Notebook
+  - Unreal Engine
+  - Linux/Unix
+  - Openshift
+  - Kubernetes
+  - Docker
+  
+
+
+## GitHub Activity
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C%23](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=VirajJaneja&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub contribution statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VirajJaneja&layout=donut&langs_count=6&theme=tokyonight&hide_border=true&exclude_repo=CompSciA-AP---2021,FNIRSMotionArtifacts,fnirsGoNoGo" alt="Language breakdown across selected repositories" />
 
 </div>
 
-## Current interests
+*The language chart excludes coursework and fNIRS data repositories. Its percentages reflect code size, not how often I commit in each language.*
 
-Applied AI · Data science · Full-stack systems · Systems programming · Embedded software
+## Connect with me
+
+- **LinkedIn:** [Viraj Janeja](https://www.linkedin.com/in/viraj-janeja-91032324b/)
+
+<!-- Add a portfolio link, public email address, or other preferred contact method here. -->
