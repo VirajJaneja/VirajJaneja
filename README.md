@@ -1,42 +1,60 @@
-# Welcome to my Github!
+<div align="center">
 
-I'm a Computer Science undergraduate at the University of Maryland, Baltimore County (UMBC), on the AI/ML track and expecting to graduate in December 2028. I build software across applied AI, data science, and full-stack systems, and I'm also interested in systems and embedded programming.
+# Viraj Janeja
 
-## What I'm working on
+### Computer Science @ UMBC · AI/ML · Building software from data to interface
 
-- Developing agentic AI systems for engineering workflows at Lockheed Martin
-- Building and deploying applications with React, Docker, and OpenShift/Kubernetes
-- Exploring systems programming, embedded software, and low-level computing
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/viraj-janeja-91032324b/)
+[![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VirajJaneja)
 
-## Experience
+</div>
 
-**College Intern, Software Engineering, Integrations, and AI/ML — Lockheed Martin**  
-*July 2026–Present*
+---
 
-- Develop Python-based agentic AI systems and custom MCP integrations for engineering workflows.
-- Deployed a React application on OpenShift and worked with routing and cross-pod communication.
-- Automated build and deployment processes with Docker and GitLab pipelines.
-- Contributed to signal-processing work with the Space department.
+I’m a Computer Science undergraduate at the University of Maryland, Baltimore County, graduating in December 2028. I like building projects that bring together software engineering, data, and interactive systems—from browser-based tools to simulations and games.
 
-**Software Engineering Intern — Technuf LLC**  
-*June–August 2023*
+## Projects
 
-- Built the frontend for a Paid Time Off module using JavaScript, HTML, and CSS.
-- Connected the module to an internal database through SQL integration.
+### Mythic Shop Tracker
+A browser-based tracker for League of Legends Mythic Shop rotations. It displays skin appearance history and estimates the next eligibility date from patch data.
 
-## Research
+**Stack:** JavaScript · D3.js · HTML · CSS · Python
 
-Across UMBC's Vinjamuri Lab and Informatics for Human Flourishing Lab, I have worked on:
+[View project](https://github.com/VirajJaneja/MythicShopTracker)
 
-- RGB-camera motion tracking and a reactive simulation built with Unity, C#, and Python.
-- Preprocessing multimodal fNIRS data and applying machine-learning methods to explore neural and physiological relationships.
-- Research presentations, a conference poster, and contributions to a published book chapter.
+### Runeterran Arena
+A Java game project with character selection, combat abilities, and a turn-based arena system.
 
-## Technical interests
+**Stack:** Java · Java Swing
 
-**Languages:** Python, Java, C++, C, C#, Haskell, Assembly  
-**Tools and libraries:** React, Unity, Docker, OpenShift, Kubernetes, GitLab, Pandas, NumPy, scikit-learn, SFML
+[View project](https://github.com/VirajJaneja/RuneterranArena)
 
-## Connect
+### Dune Sim
+An interactive C++ simulation inspired by the landscape of Arrakis, with terrain editing and an evolving sandworm simulation.
 
-[LinkedIn](https://www.linkedin.com/in/viraj-janeja-91032324b/) · [GitHub](https://github.com/VirajJaneja)
+**Stack:** C++ · SFML · CMake
+
+[View project](https://github.com/VirajJaneja/dune-sim)
+
+## Tech Stack
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![C%23](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+</div>
+
+## Current interests
+
+Applied AI · Data science · Full-stack systems · Systems programming · Embedded software
