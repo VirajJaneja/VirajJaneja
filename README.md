@@ -64,18 +64,7 @@ A Java Swing turn-based battle game. Build a team of characters, manage skill po
   - Kubernetes
   - Docker
   
-
-
-## GitHub Activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=VirajJaneja&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub contribution statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VirajJaneja&layout=donut&langs_count=6&theme=tokyonight&hide_border=true&exclude_repo=CompSciA-AP---2021,FNIRSMotionArtifacts,fnirsGoNoGo" alt="Language breakdown across selected repositories" />
-
 </div>
-
-*The language chart excludes coursework and fNIRS data repositories. Its percentages reflect code size, not how often I commit in each language.*
 
 ## Connect with me
 
